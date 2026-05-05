@@ -1,0 +1,30 @@
+[
+  {
+    "name": "Reading",
+    "font": "book",
+    "description": {
+      "en_us": "Manga, ebooks, comics, and reading servers"
+    }
+  },
+  {
+    "name": "Media",
+    "font": "play-circle",
+    "description": {
+      "en_us": "Media streaming and management"
+    }
+  },
+  {
+    "name": "Tools",
+    "font": "wrench",
+    "description": {
+      "en_us": "Utilities and helper apps"
+    }
+  },
+  {
+    "name": "Self-hosted",
+    "font": "server",
+    "description": {
+      "en_us": "Self-hosted services"
+    }
+  }
+]
