@@ -22,7 +22,7 @@ services:
       description:
         en_us: Self-hosted manga reader server (Suwayomi-Enhanced fork) with Kindle delivery, OPDS extras, metadata override, and more.
       developer: sebastianov92
-      icon: https://raw.githubusercontent.com/sebastianov92/Zorn-CasaOS/main/Apps/Suwayomi-Enhanced/icon.png
+      icon: https://raw.githubusercontent.com/sebastianov92/ZornStore-CasaOS/main/Apps/Suwayomi-Enhanced/icon.png
       tagline:
         en_us: Manga server, Enhanced
       title:
@@ -60,10 +60,10 @@ x-casaos:
     en_us: Manga server, Enhanced
   developer: sebastianov92
   author: sebastianov92
-  icon: https://raw.githubusercontent.com/sebastianov92/Zorn-CasaOS/main/Apps/Suwayomi-Enhanced/icon.png
-  thumbnail: https://raw.githubusercontent.com/sebastianov92/Zorn-CasaOS/main/Apps/Suwayomi-Enhanced/thumbnail.png
+  icon: https://raw.githubusercontent.com/sebastianov92/ZornStore-CasaOS/main/Apps/Suwayomi-Enhanced/icon.png
+  thumbnail: https://raw.githubusercontent.com/sebastianov92/ZornStore-CasaOS/main/Apps/Suwayomi-Enhanced/thumbnail.png
   screenshot_link:
-    - https://raw.githubusercontent.com/sebastianov92/Zorn-CasaOS/main/Apps/Suwayomi-Enhanced/screenshot-1.png
+    - https://raw.githubusercontent.com/sebastianov92/ZornStore-CasaOS/main/Apps/Suwayomi-Enhanced/screenshot-1.png
   title:
     en_us: Suwayomi-Enhanced
   category: Reading

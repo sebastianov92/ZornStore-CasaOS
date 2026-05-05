@@ -1,4 +1,4 @@
-# Zorn-CasaOS
+# ZornStore-CasaOS
 
 Custom CasaOS app store by [@sebastianov92](https://github.com/sebastianov92).
 
@@ -9,7 +9,7 @@ Custom CasaOS app store by [@sebastianov92](https://github.com/sebastianov92).
 3. Paste this URL:
 
    ```
-   https://github.com/sebastianov92/Zorn-CasaOS/archive/refs/heads/main.zip
+   https://github.com/sebastianov92/ZornStore-CasaOS/archive/refs/heads/main.zip
    ```
 
 4. Click **Add** → apps will appear under the **Zorn** source.
@@ -23,7 +23,7 @@ Custom CasaOS app store by [@sebastianov92](https://github.com/sebastianov92).
 ## Repo structure
 
 ```
-Zorn-CasaOS/
+ZornStore-CasaOS/
 ├── category-list.json
 ├── featured-apps.json
 ├── recommend-list.json
